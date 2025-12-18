@@ -26,8 +26,9 @@ All the images below are from the **same Linux system.** They just have differen
 - ![Desktop BeOS R5](assets/screenshots/beosr5_03_desktop.png)
 - ![Desktop Mac OS X 10.5 Leopard](assets/screenshots/macosx_leopard_03_desktop.png)
 
-Several more themes are supported, including command line only themes via bashrc and aliases that emulate MS-DOS 6.22, Apple II, 
-A full end-to-end **video demonstration** is included in this repository, showing:
+Several more themes are supported, including command line only themes via bashrc and aliases that emulate MS-DOS 6.22, Apple II, and CP/M-86.
+
+A full end-to-end **video demonstration** will be included in this repository, showing:
 - Theme selection
 - Explicit reboot prompts
 - Plymouth boot splash
