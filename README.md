@@ -15,7 +15,7 @@ Unlike simple theme switchers, Retromorph coordinates changes to the desktop, wi
 The images below show the application main window and a companion tool for editing theme metadata.
 
 - ![Theme selection interface](assets/screenshots/app_main_window.png)
-- ![Theme metadata editor] (assets/screenshots/app_theme_metadata_editor.png)
+- ![Theme metadata editor](assets/screenshots/app_theme_metadata_editor.png)
 All the images below are from the **same Linux system.** They just have different themes applied to plymouth, sddm-greeter, and XFCE.
 - ![Login screen Mac OS 9](assets/screenshots/macos9_02_login.png)
 - ![Desktop Mac OS 9](assets/screenshots/macos9_03_desktop.png)
